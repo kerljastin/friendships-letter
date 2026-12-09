@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#6c7b4b" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>A Friendship Letter For You</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;1,400;1,500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Reusable SVG graphics (flower, Snoopy, Totoro) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+
+      <!-- Flower: pink lily -->
+      <symbol id="flower" viewBox="0 0 120 160">
+
+        <!-- Stem -->
+        <path d="M60 72 C58 98 57 124 62 152" fill="none"
+              stroke="#a9bd93" stroke-width="3.4" stroke-linecap="round"/>
+
+        <!-- Leaves -->
+        <path d="M61 108 C78 96 98 94 112 102 C98 114 80 118 61 110 Z"
+              fill="#b7c99d" stroke="#7e9864" stroke-width="1"/>
+        <path d="M61 109 C80 102 98 100 108 102" fill="none"
+              stroke="#6f8a56" stroke-width="1"/>
+
+        <path d="M60 130 C44 118 26 116 12 124 C26 134 44 138 60 132 Z"
+              fill="#b7c99d" stroke="#7e9864" stroke-width="1"/>
+        <path d="M60 131 C42 126 26 124 16 125" fill="none"
+              stroke="#6f8a56" stroke-width="1"/>
+
+        <!-- Bloom -->
+        <g transform="translate(60 54)">
+
+          <!-- Six petals -->
+          <g transform="rotate(0)">
+            <path d="M0,5 C-8,-1 -13,-16 -10,-31 C-8,-40 -4,-48 0,-50 C4,-48 8,-40 10,-31 C13,-16 8,-1 0,5 Z" fill="#f7cddd" stroke="#e3a7bb" stroke-width="0.8" stroke-linejoin="round"/>
+            <path d="M0,5 C-6,1 -8,-9 -6,-18 C-3,-24 3,-24 6,-18 C8,-9 6,1 0,5 Z" fill="#eea0b8"/>
+            <ellipse cx="0" cy="-37" rx="4.5" ry="8" fill="#fff7f9" opacity="0.85"/>
+            <path d="M0,2 C-1,-16 1,-34 0,-45" fill="none" stroke="#e7a4bb" stroke-width="0.9" opacity="0.75"/>
+            <g fill="#d27a98" opacity="0.8">
+              <circle cx="-3" cy="-9" r="1.15"/><circle cx="2.6" cy="-13" r="0.95"/>
+              <circle cx="-1" cy="-17" r="0.8"/><circle cx="3" cy="-7" r="0.7"/>
+            </g>
+          </g>
+          <g transform="rotate(60)">
+            <path d="M0,5 C-8,-1 -13,-16 -10,-31 C-8,-40 -4,-48 0,-50 C4,-48 8,-40 10,-31 C13,-16 8,-1 0,5 Z" fill="#f7cddd" stroke="#e3a7bb" stroke-width="0.8" stroke-linejoin="round"/>
+            <path d="M0,5 C-6,1 -8,-9 -6,-18 C-3,-24 3,-24 6,-18 C8,-9 6,1 0,5 Z" fill="#eea0b8"/>
+            <ellipse cx="0" cy="-37" rx="4.5" ry="8" fill="#fff7f9" opacity="0.85"/>
+            <path d="M0,2 C-1,-16 1,-34 0,-45" fill="none" stroke="#e7a4bb" stroke-width="0.9" opacity="0.75"/>
+            <g fill="#d27a98" opacity="0.8">
+              <circle cx="-3" cy="-9" r="1.15"/><circle cx="2.6" cy="-13" r="0.95"/>
+              <circle cx="-1" cy="-17" r="0.8"/><circle cx="3" cy="-7" r="0.7"/>
+            </g>
+          </g>
+          <g transform="rotate(120)">
+            <path d="M0,5 C-8,-1 -13,-16 -10,-31 C-8,-40 -4,-48 0,-50 C4,-48 8,-40 10,-31 C13,-16 8,-1 0,5 Z" fill="#f7cddd" stroke="#e3a7bb" stroke-width="0.8" stroke-linejoin="round"/>
+            <path d="M0,5 C-6,1 -8,-9 -6,-18 C-3,-24 3,-24 6,-18 C8,-9 6,1 0,5 Z" fill="#eea0b8"/>
+            <ellipse cx="0" cy="-37" rx="4.5" ry="8" fill="#fff7f9" opacity="0.85"/>
+            <path d="M0,2 C-1,-16 1,-34 0,-45" fill="none" stroke="#e7a4bb" stroke-width="0.9" opacity="0.75"/>
+            <g fill="#d27a98" opacity="0.8">
+              <circle cx="-3" cy="-9" r="1.15"/><circle cx="2.6" cy="-13" r="0.95"/>
+              <circle cx="-1" cy="-17" r="0.8"/><circle cx="3" cy="-7" r="0.7"/>
+            </g>
+          </g>
+          <g transform="rotate(180)">
+            <path d="M0,5 C-8,-1 -13,-16 -10,-31 C-8,-40 -4,-48 0,-50 C4,-48 8,-40 10,-31 C13,-16 8,-1 0,5 Z" fill="#f7cddd" stroke="#e3a7bb" stroke-width="0.8" stroke-linejoin="round"/>
+            <path d="M0,5 C-6,1 -8,-9 -6,-18 C-3,-24 3,-24 6,-18 C8,-9 6,1 0,5 Z" fill="#eea0b8"/>
+            <ellipse cx="0" cy="-37" rx="4.5" ry="8" fill="#fff7f9" opacity="0.85"/>
+            <path d="M0,2 C-1,-16 1,-34 0,-45" fill="none" stroke="#e7a4bb" stroke-width="0.9" opacity="0.75"/>
+            <g fill="#d27a98" opacity="0.8">
+              <circle cx="-3" cy="-9" r="1.15"/><circle cx="2.6" cy="-13" r="0.95"/>
+              <circle cx="-1" cy="-17" r="0.8"/><circle cx="3" cy="-7" r="0.7"/>
+            </g>
+          </g>
+          <g transform="rotate(240)">
+            <path d="M0,5 C-8,-1 -13,-16 -10,-31 C-8,-40 -4,-48 0,-50 C4,-48 8,-40 10,-31 C13,-16 8,-1 0,5 Z" fill="#f7cddd" stroke="#e3a7bb" stroke-width="0.8" stroke-linejoin="round"/>
+            <path d="M0,5 C-6,1 -8,-9 -6,-18 C-3,-24 3,-24 6,-18 C8,-9 6,1 0,5 Z" fill="#eea0b8"/>
+            <ellipse cx="0" cy="-37" rx="4.5" ry="8" fill="#fff7f9" opacity="0.85"/>
+            <path d="M0,2 C-1,-16 1,-34 0,-45" fill="none" stroke="#e7a4bb" stroke-width="0.9" opacity="0.75"/>
+            <g fill="#d27a98" opacity="0.8">
+              <circle cx="-3" cy="-9" r="1.15"/><circle cx="2.6" cy="-13" r="0.95"/>
+              <circle cx="-1" cy="-17" r="0.8"/><circle cx="3" cy="-7" r="0.7"/>
+            </g>
+          </g>
+          <g transform="rotate(300)">
+            <path d="M0,5 C-8,-1 -13,-16 -10,-31 C-8,-40 -4,-48 0,-50 C4,-48 8,-40 10,-31 C13,-16 8,-1 0,5 Z" fill="#f7cddd" stroke="#e3a7bb" stroke-width="0.8" stroke-linejoin="round"/>
+            <path d="M0,5 C-6,1 -8,-9 -6,-18 C-3,-24 3,-24 6,-18 C8,-9 6,1 0,5 Z" fill="#eea0b8"/>
+            <ellipse cx="0" cy="-37" rx="4.5" ry="8" fill="#fff7f9" opacity="0.85"/>
+            <path d="M0,2 C-1,-16 1,-34 0,-45" fill="none" stroke="#e7a4bb" stroke-width="0.9" opacity="0.75"/>
+            <g fill="#d27a98" opacity="0.8">
+              <circle cx="-3" cy="-9" r="1.15"/><circle cx="2.6" cy="-13" r="0.95"/>
+              <circle cx="-1" cy="-17" r="0.8"/><circle cx="3" cy="-7" r="0.7"/>
+            </g>
+          </g>
+
+          <!-- Throat -->
+          <circle r="6.5" fill="#e9a3b9"/>
+          <circle r="3.2" fill="#f6d4df"/>
+
+          <!-- Pistil -->
+          <path d="M0,2 Q1,-4 0,-9" fill="none" stroke="#e4e2ad" stroke-width="1.5" stroke-linecap="round"/>
+          <circle cx="-1.6" cy="-9" r="1.1" fill="#e7e2b4"/>
+          <circle cx="1.6" cy="-9" r="1.1" fill="#e7e2b4"/>
+          <circle cx="0" cy="-10.2" r="1.9" fill="#efeac0"/>
+
+          <!-- Stamens -->
+          <g stroke="#f0d7a2" stroke-width="1.2" fill="none" stroke-linecap="round">
+            <path d="M0,1 Q2,-4 6,-10.4"/>
+            <path d="M0,1 Q4,-2 12,0"/>
+            <path d="M0,1 Q2,5 6,10.4"/>
+            <path d="M0,1 Q-2,5 -6,10.4"/>
+            <path d="M0,1 Q-4,-2 -12,0"/>
+            <path d="M0,1 Q-2,-4 -6,-10.4"/>
+          </g>
+          <g fill="#cf8a34" stroke="#a86b22" stroke-width="0.5">
+            <ellipse cx="6" cy="-10.4" rx="3.4" ry="1.3" transform="rotate(30 6 -10.4)"/>
+            <ellipse cx="12" cy="0" rx="3.4" ry="1.3" transform="rotate(90 12 0)"/>
+            <ellipse cx="6" cy="10.4" rx="3.4" ry="1.3" transform="rotate(150 6 10.4)"/>
+            <ellipse cx="-6" cy="10.4" rx="3.4" ry="1.3" transform="rotate(210 -6 10.4)"/>
+            <ellipse cx="-12" cy="0" rx="3.4" ry="1.3" transform="rotate(270 -12 0)"/>
+            <ellipse cx="-6" cy="-10.4" rx="3.4" ry="1.3" transform="rotate(330 -6 -10.4)"/>
+          </g>
+
+        </g>
+      </symbol>
+
+      <!-- Snoopy: cute white beagle -->
+      <symbol id="snoopy" viewBox="0 0 180 150">
+
+        <!-- Tail -->
+        <path d="M55 105 Q30 95 38 75 Q45 65 52 78"
+              fill="white" stroke="#292923" stroke-width="3" stroke-linecap="round"/>
+
+        <!-- Body -->
+        <ellipse cx="90" cy="105" rx="43" ry="27"
+                 fill="white" stroke="#292923" stroke-width="3"/>
+
+        <!-- Ear -->
+        <path d="M102 35 Q132 28 133 70 Q135 100 112 95 Q100 80 102 35"
+              fill="#292923"/>
+
+        <!-- Head -->
+        <ellipse cx="88" cy="68" rx="42" ry="36"
+                 fill="white" stroke="#292923" stroke-width="3"/>
+
+        <!-- Muzzle -->
+        <ellipse cx="60" cy="77" rx="24" ry="16"
+                 fill="white" stroke="#292923" stroke-width="2.5"/>
+
+        <!-- Nose -->
+        <ellipse cx="40" cy="71" rx="8" ry="6" fill="#292923"/>
+
+        <!-- Eye -->
+        <circle cx="82" cy="57" r="3" fill="#292923"/>
+
+        <!-- Collar -->
+        <path d="M74 101 Q95 111 116 100"
+              fill="none" stroke="#c85d70" stroke-width="7" stroke-linecap="round"/>
+
+        <!-- Feet -->
+        <ellipse cx="72" cy="130" rx="20" ry="8"
+                 fill="white" stroke="#292923" stroke-width="2.5"/>
+        <ellipse cx="112" cy="130" rx="20" ry="8"
+                 fill="white" stroke="#292923" stroke-width="2.5"/>
+
+        <!-- Heart -->
+        <text x="145" y="35" font-size="25" fill="#d98ba8">♡</text>
+
+      </symbol>
+
+      <!-- Totoro: round forest spirit with pointed ears -->
+      <symbol id="totoro" viewBox="0 0 180 150">
+
+        <!-- Ears -->
+        <path d="M50 65 L42 20 Q62 22 75 52Z"
+              fill="#89947c" stroke="#42483d" stroke-width="3"/>
+        <path d="M105 52 L138 20 Q143 48 125 70Z"
+              fill="#89947c" stroke="#42483d" stroke-width="3"/>
+
+        <!-- Body -->
+        <path d="M32 112 Q25 65 60 50 Q90 35 120 50 Q155 65 148 112 Q140 140 90 140 Q40 140 32 112Z"
+              fill="#89947c" stroke="#42483d" stroke-width="3"/>
+
+        <!-- Belly -->
+        <ellipse cx="90" cy="108" rx="40" ry="27"
+                 fill="#eee9d9" stroke="#42483d" stroke-width="2"/>
+
+        <!-- Eyes -->
+        <circle cx="66" cy="77" r="7" fill="white"/>
+        <circle cx="114" cy="77" r="7" fill="white"/>
+        <circle cx="67" cy="78" r="3.5" fill="#292923"/>
+        <circle cx="113" cy="78" r="3.5" fill="#292923"/>
+
+        <!-- Nose -->
+        <ellipse cx="90" cy="88" rx="7" ry="5" fill="#42483d"/>
+
+        <!-- Whiskers -->
+        <path d="M57 90 L35 85 M57 96 L34 98 M123 90 L145 85 M123 96 L146 98"
+              stroke="#42483d" stroke-width="2" stroke-linecap="round" fill="none"/>
+
+        <!-- Belly markings -->
+        <path d="M75 100 L80 108 L85 100 M95 100 L100 108 L105 100"
+              fill="none" stroke="#89947c" stroke-width="3" stroke-linecap="round"/>
+
+        <!-- Small leaf -->
+        <path d="M135 40 Q155 15 160 42 Q150 55 135 40Z" fill="#a8bb86"/>
+
+      </symbol>
+
+    </defs>
+  </svg>
+
+  <!-- HERO -->
+  <header class="hero">
+    <span class="deco heart deco-1">♡</span>
+    <p class="eyebrow">A little world made for you</p>
+    <h1>A Friendship Letter For You</h1>
+    <p class="tagline">Flowers, favorite things, and a little bit of love.</p>
+
+    <div class="flowers">
+      <svg class="flower sway" style="animation-delay:-1s"><use href="#flower"/></svg>
+      <svg class="flower big sway"><use href="#flower"/></svg>
+      <svg class="flower sway" style="animation-delay:-3s"><use href="#flower"/></svg>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- LETTER -->
+    <section class="letter-card card reveal">
+      <p class="label">A little letter</p>
+      <h2 class="script">Dear Lly Anne,</h2>
+
+      <p>I made this little corner of the internet just for you. A small reminder that you've been a good friend to me.</p>
+      <div class="divider"></div>
+      <p>I hope your days bloom with happiness, warmth, and beautiful little moments.</p>
+
+      <!-- Hidden part of the letter that expands when opened -->
+      <div class="extra-wrap" id="extraLetter">
+        <div>
+          <div class="divider"></div>
+          <p>I know this is a little different from the wish you asked for, 
+           but I hope it still brings a smile to your face.</p>
+        <div class="divider"></div>
+          <p> I picked the Snoopy Shirt because it reminded me of you.
+            Why? Because I know these two things combined in one are your favorites, and 
+            I wanted to make sure you had a little something that is useful and would make you happy.
+           Thank you for being such a good friend and making
+                ordinary days feel a little more special. 
+                Continue to always put an effort for your friends, 
+                and I hope you know that it doesn't go unnoticed.
+                You deserve all the beautiful things
+                this world has to offer.</p>
+         <p class="signature">Whenever you see a lily, I hope it
+            reminds you of this little letter.♡</p>
+        <p class="signature-name">YOUR NAME</p>
+        </div>
+      </div>
+
+      <button id="openLetter" class="btn" aria-expanded="false">Open my letter ♡</button>
+    </section>
+
+    <!-- MEMORIES -->
+    <section class="section reveal">
+      <p class="label light">A collection of memories</p>
+      <h2>Our Little Moments</h2>
+      <p class="sub">Tap a photo to see it up close ♡</p>
+    </section>
+
+    <div class="memory-grid" id="memoryGrid"></div>
+
+    <!-- FAVORITES -->
+    <section class="section reveal">
+      <p class="label light">A collection of little joys</p>
+      <h2>Your Favorites</h2>
+      <p class="sub">A few things that make your world extra cute ♡</p>
+    </section>
+
+    <div class="favorites">
+
+      <!-- Snoopy (inline so he can animate) -->
+<article class="card fav-card reveal">
+  <div class="art">
+    <svg class="fav-svg snoopy-svg" id="snoopySvg" viewBox="0 0 180 150" role="img" aria-label="Snoopy, a cute white beagle">
+      <g class="snoopy-breathe">
+        <!-- Tail -->
+        <path class="snoopy-tail" d="M55 105 Q30 95 38 75 Q45 65 52 78"
+              fill="white" stroke="#292923" stroke-width="3" stroke-linecap="round"/>
+
+        <!-- Body -->
+        <ellipse cx="90" cy="105" rx="43" ry="27"
+                 fill="white" stroke="#292923" stroke-width="3"/>
+
+        <!-- Ear -->
+        <path class="snoopy-ear" d="M102 35 Q132 28 133 70 Q135 100 112 95 Q100 80 102 35"
+              fill="#292923"/>
+
+        <!-- Head -->
+        <ellipse cx="88" cy="68" rx="42" ry="36"
+                 fill="white" stroke="#292923" stroke-width="3"/>
+
+        <!-- Muzzle -->
+        <ellipse cx="60" cy="77" rx="24" ry="16"
+                 fill="white" stroke="#292923" stroke-width="2.5"/>
+
+        <!-- Nose -->
+        <ellipse cx="40" cy="71" rx="8" ry="6" fill="#292923"/>
+
+        <!-- Eye (grouped so it can blink) -->
+        <g class="snoopy-eye">
+          <circle cx="82" cy="57" r="3" fill="#292923"/>
+        </g>
+
+        <!-- Collar -->
+        <path d="M74 101 Q95 111 116 100"
+              fill="none" stroke="#c85d70" stroke-width="7" stroke-linecap="round"/>
+
+        <!-- Feet -->
+        <ellipse cx="72" cy="130" rx="20" ry="8"
+                 fill="white" stroke="#292923" stroke-width="2.5"/>
+        <ellipse cx="112" cy="130" rx="20" ry="8"
+                 fill="white" stroke="#292923" stroke-width="2.5"/>
+
+        <!-- Floating heart -->
+        <g class="snoopy-heart">
+          <text x="145" y="35" font-size="25" fill="#d98ba8">♡</text>
+        </g>
+      </g>
+    </svg>
+
+    <span class="mini-heart">♡</span>
+  </div>
+  <h3>Snoopy</h3>
+  <p class="fav-desc">Your favorite little beagle.</p>
+  <button class="btn small" data-action="snoopy">Say hello ♡</button>
+</article>
+      <!-- Matcha (inline so it can animate) -->
+      <article class="card fav-card reveal">
+        <div class="art">
+          <svg class="fav-svg matcha-svg" viewBox="0 0 160 160" role="img" aria-label="Matcha latte cup">
+            <defs>
+              <clipPath id="cupClip">
+                <path d="M45 60 L115 60 L105 140 Q104 146 98 146 L62 146 Q56 146 55 140 Z"/>
+              </clipPath>
+            </defs>
+
+            <g id="matchaCup" class="matcha-cup">
+              <!-- Straw -->
+              <rect x="95" y="8" width="12" height="62" rx="6" fill="#8fa86b" transform="rotate(25 101 40)"/>
+
+              <!-- Empty glass -->
+              <path d="M45 60 L115 60 L105 140 Q104 146 98 146 L62 146 Q56 146 55 140 Z" fill="#f3efd9"/>
+
+              <!-- Liquid (scaled down with each sip) -->
+              <g clip-path="url(#cupClip)">
+                <rect id="matchaLiquid" class="matcha-liquid" x="40" y="60" width="80" height="90" fill="#a8bd8a"/>
+              </g>
+
+              <!-- Glass outline -->
+              <path d="M45 60 L115 60 L105 140 Q104 146 98 146 L62 146 Q56 146 55 140 Z"
+                    fill="none" stroke="#6f7e49" stroke-width="4" stroke-linejoin="round"/>
+
+              <!-- Rim -->
+              <rect x="40" y="52" width="80" height="12" rx="6" fill="#c3d4a6" stroke="#6f7e49" stroke-width="3"/>
+
+              <!-- Foam heart -->
+              <path d="M80 68 C72 60 70 54 74 51 C77 48 80 51 80 54 C80 51 83 48 86 51 C90 54 88 60 80 68 Z" fill="#fffaea"/>
+
+              <!-- Label -->
+              <rect x="60" y="92" width="40" height="28" rx="6" fill="#fffaea" opacity="0.92"/>
+              <text x="80" y="103" font-family="DM Sans, Arial" font-size="8" fill="#6f7e49" text-anchor="middle">little</text>
+              <text x="80" y="114" font-family="DM Sans, Arial" font-size="10" font-weight="bold" fill="#6f7e49" text-anchor="middle">MATCHA</text>
+            </g>
+          </svg>
+
+          <span class="sparkle s1">✦</span>
+          <span class="sparkle s2">✧</span>
+          <span class="sip-bubble" id="sipBubble">Ahh ♡</span>
+        </div>
+
+        <h3>Matcha</h3>
+        <p class="fav-desc">A little cup of happiness.</p>
+        <p class="sip-count" id="sipCount"></p>
+        <button class="btn small" id="matchaBtn">Take a sip ♡</button>
+      </article>
+
+     <!-- Totoro (inline so he can animate) -->
+<article class="card fav-card reveal">
+  <div class="art">
+    <svg class="fav-svg totoro-svg" id="totoroSvg" viewBox="0 0 180 150" role="img" aria-label="Totoro, a round gray forest spirit">
+      <g class="totoro-breathe">
+        <!-- Ears -->
+        <path class="ear-l" d="M50 65 L42 20 Q62 22 75 52Z"
+              fill="#89947c" stroke="#42483d" stroke-width="3"/>
+        <path class="ear-r" d="M105 52 L138 20 Q143 48 125 70Z"
+              fill="#89947c" stroke="#42483d" stroke-width="3"/>
+
+        <!-- Body -->
+        <path d="M32 112 Q25 65 60 50 Q90 35 120 50 Q155 65 148 112 Q140 140 90 140 Q40 140 32 112Z"
+              fill="#89947c" stroke="#42483d" stroke-width="3"/>
+
+        <!-- Belly -->
+        <ellipse cx="90" cy="108" rx="40" ry="27"
+                 fill="#eee9d9" stroke="#42483d" stroke-width="2"/>
+
+        <!-- Eyes (grouped so they can blink) -->
+        <g class="totoro-eye">
+          <circle cx="66" cy="77" r="7" fill="white"/>
+          <circle cx="67" cy="78" r="3.5" fill="#292923"/>
+        </g>
+        <g class="totoro-eye">
+          <circle cx="114" cy="77" r="7" fill="white"/>
+          <circle cx="113" cy="78" r="3.5" fill="#292923"/>
+        </g>
+
+        <!-- Nose -->
+        <ellipse cx="90" cy="88" rx="7" ry="5" fill="#42483d"/>
+
+        <!-- Whiskers -->
+        <path d="M57 90 L35 85 M57 96 L34 98 M123 90 L145 85 M123 96 L146 98"
+              stroke="#42483d" stroke-width="2" stroke-linecap="round" fill="none"/>
+
+        <!-- Belly markings -->
+        <path d="M75 100 L80 108 L85 100 M95 100 L100 108 L105 100"
+              fill="none" stroke="#89947c" stroke-width="3" stroke-linecap="round"/>
+
+        <!-- Leaf by his ear -->
+        <path class="totoro-leaf" d="M135 40 Q155 15 160 42 Q150 55 135 40Z" fill="#a8bb86"/>
+      </g>
+    </svg>
+
+    <span class="sparkle s1">✦</span>
+    <span class="sparkle s2">✧</span>
+  </div>
+  <h3>Totoro</h3>
+  <p class="fav-desc">Your cozy forest friend.</p>
+  <button class="btn small" data-action="totoro">Visit the forest ♡</button>
+</article>
+    </div>
+
+ 
+  </main>
+
+  <footer class="footer">
+    Made with little flowers and lots of ♡
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lb-close" id="lbClose" aria-label="Close">×</button>
+    <button class="lb-nav prev" id="lbPrev" aria-label="Previous">‹</button>
+    <figure class="lb-figure">
+      <img id="lbImg" alt="" />
+      <figcaption>
+        <span id="lbCap"></span>
+        <small id="lbDate"></small>
+      </figcaption>
+    </figure>
+    <button class="lb-nav next" id="lbNext" aria-label="Next">›</button>
+  </div>
+
+  <!-- Toast message -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
